@@ -20,7 +20,7 @@
         "dip"
       ],
       "status": "expired",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-11-30"
     },
     "nysb:26-12408": {
       "court": "nysb",
@@ -2290,7 +2290,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338340",
       "signals": [],
       "status": "watching",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-30"
     },
     "njb:26-23095": {
       "court": "njb",
@@ -2310,7 +2310,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338358",
       "signals": [],
       "status": "watching",
-      "last_seen": "2026-11-27"
+      "last_seen": "2026-11-30"
     },
     "njb:26-23142": {
       "court": "njb",
@@ -2340,7 +2340,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338369",
       "signals": [],
       "status": "watching",
-      "last_seen": "2026-11-27"
+      "last_seen": "2026-11-30"
     },
     "njb:26-23161": {
       "court": "njb",
