@@ -624,7 +624,7 @@
         "first_day"
       ],
       "status": "expired",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     "txsb:26-37946": {
       "court": "txsb",
@@ -2078,7 +2078,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338227",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     "njb:26-22846": {
       "court": "njb",
@@ -2100,7 +2100,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338258",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-11-30"
     },
     "nysb:26-23143": {
       "court": "nysb",
