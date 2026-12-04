@@ -248,7 +248,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1148444",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-04"
     },
     "njb:26-21578": {
       "court": "njb",
@@ -1083,7 +1083,7 @@
         "joint_admin"
       ],
       "status": "queued",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     "deb:26-11700": {
       "court": "deb",
@@ -2014,7 +2014,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338167",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-04"
     },
     "njb:26-22721": {
       "court": "njb",
@@ -2100,7 +2100,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338258",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-04"
     },
     "nysb:26-23143": {
       "court": "nysb",
@@ -2170,7 +2170,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338294",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-11-21"
+      "last_seen": "2026-12-04"
     },
     "njb:26-22988": {
       "court": "njb",
@@ -2460,9 +2460,11 @@
       "name": "Innventure Management Services, LLC",
       "first_seen": "2026-12-02",
       "link": "https://ecf.deb.uscourts.gov/cgi-bin/DktRpt.pl?203512",
-      "signals": [],
+      "signals": [
+        "joint_admin"
+      ],
       "status": "watching",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-04"
     },
     "deb:26-11918": {
       "court": "deb",
@@ -2470,9 +2472,11 @@
       "name": "Innventure LLC",
       "first_seen": "2026-12-02",
       "link": "https://ecf.deb.uscourts.gov/cgi-bin/DktRpt.pl?203511",
-      "signals": [],
+      "signals": [
+        "joint_admin"
+      ],
       "status": "watching",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-04"
     },
     "deb:26-11917": {
       "court": "deb",
@@ -2480,9 +2484,13 @@
       "name": "Innventure, Inc.",
       "first_seen": "2026-12-02",
       "link": "https://ecf.deb.uscourts.gov/cgi-bin/DktRpt.pl?203510",
-      "signals": [],
-      "status": "watching",
-      "last_seen": "2026-12-03"
+      "signals": [
+        "claims_agent",
+        "first_day",
+        "joint_admin"
+      ],
+      "status": "queued",
+      "last_seen": "2026-12-04"
     },
     "nysb:26-36277": {
       "court": "nysb",
@@ -2532,6 +2540,26 @@
       "name": "Port Jervis JB LLC",
       "first_seen": "2026-12-03",
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338544",
+      "signals": [],
+      "status": "watching",
+      "last_seen": "2026-12-04"
+    },
+    "nysb:26-12857": {
+      "court": "nysb",
+      "case_no": "26-12857",
+      "name": "10 West 122nd Street MA LLC",
+      "first_seen": "2026-12-04",
+      "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338588",
+      "signals": [],
+      "status": "watching",
+      "last_seen": "2026-12-04"
+    },
+    "njb:26-23606": {
+      "court": "njb",
+      "case_no": "26-23606",
+      "name": "EA Team Inc.",
+      "first_seen": "2026-12-04",
+      "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1150673",
       "signals": [],
       "status": "watching",
       "last_seen": "2026-12-04"
