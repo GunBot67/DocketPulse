@@ -112,7 +112,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1148251",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-07"
     },
     "deb:26-10332": {
       "court": "deb",
@@ -475,7 +475,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?337856",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "deb:26-11649": {
       "court": "deb",
@@ -562,7 +562,7 @@
         "joint_admin"
       ],
       "status": "queued",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-07"
     },
     "njb:26-21913": {
       "court": "njb",
@@ -582,7 +582,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?337860",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "njb:26-21924": {
       "court": "njb",
@@ -2024,7 +2024,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1149738",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "njb:26-22761": {
       "court": "njb",
@@ -2562,7 +2562,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1150673",
       "signals": [],
       "status": "watching",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-07"
     },
     "nysb:26-12840": {
       "court": "nysb",
@@ -2668,7 +2668,37 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1150690",
       "signals": [],
       "status": "watching",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-07"
+    },
+    "njb:26-23655": {
+      "court": "njb",
+      "case_no": "26-23655",
+      "name": "LC Altair III LP",
+      "first_seen": "2026-12-07",
+      "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1150722",
+      "signals": [],
+      "status": "watching",
+      "last_seen": "2026-12-07"
+    },
+    "njb:26-23653": {
+      "court": "njb",
+      "case_no": "26-23653",
+      "name": "LC Altair II LLC",
+      "first_seen": "2026-12-07",
+      "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1150720",
+      "signals": [],
+      "status": "watching",
+      "last_seen": "2026-12-07"
+    },
+    "njb:26-23652": {
+      "court": "njb",
+      "case_no": "26-23652",
+      "name": "LC Altair LLC",
+      "first_seen": "2026-12-07",
+      "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1150719",
+      "signals": [],
+      "status": "watching",
+      "last_seen": "2026-12-07"
     }
   },
   "enrich_log": {}
