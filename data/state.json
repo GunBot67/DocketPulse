@@ -170,7 +170,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?337672",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-12-17"
     },
     "deb:26-11589": {
       "court": "deb",
@@ -435,7 +435,7 @@
         "first_day"
       ],
       "status": "expired",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     "njb:26-21876": {
       "court": "njb",
@@ -475,7 +475,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?337856",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-17"
     },
     "deb:26-11649": {
       "court": "deb",
@@ -1477,7 +1477,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1149197",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-17"
     },
     "txsb:26-38234": {
       "court": "txsb",
@@ -1611,7 +1611,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338062",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     "deb:26-11762": {
       "court": "deb",
@@ -2200,7 +2200,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338321",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-17"
     },
     "njb:26-23058": {
       "court": "njb",
@@ -2247,7 +2247,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338338",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-17"
     },
     "nysb:26-36238": {
       "court": "nysb",
@@ -2554,7 +2554,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338588",
       "signals": [],
       "status": "watching",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-17"
     },
     "njb:26-23606": {
       "court": "njb",
@@ -2994,6 +2994,16 @@
       "name": "2 Hillard Ave LLC",
       "first_seen": "2026-12-17",
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1151145",
+      "signals": [],
+      "status": "watching",
+      "last_seen": "2026-12-17"
+    },
+    "njb:26-24073": {
+      "court": "njb",
+      "case_no": "26-24073",
+      "name": "Sergey Mitrofanov",
+      "first_seen": "2026-12-17",
+      "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1151194",
       "signals": [],
       "status": "watching",
       "last_seen": "2026-12-17"
