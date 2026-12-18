@@ -1643,7 +1643,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338070",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     "njb:26-22497": {
       "court": "njb",
@@ -2300,7 +2300,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1150150",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     "nysb:26-23169": {
       "court": "nysb",
@@ -2320,7 +2320,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1150199",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     "nysb:26-12736": {
       "court": "nysb",
@@ -2416,7 +2416,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     "nysb:26-23197": {
       "court": "nysb",
@@ -2683,7 +2683,7 @@
         "joint_admin"
       ],
       "status": "watching",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     "njb:26-23653": {
       "court": "njb",
@@ -2696,7 +2696,7 @@
         "joint_admin"
       ],
       "status": "watching",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     "njb:26-23652": {
       "court": "njb",
@@ -2787,7 +2787,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1150915",
       "signals": [],
       "status": "watching",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     "njb:26-23836": {
       "court": "njb",
@@ -3004,6 +3004,16 @@
       "name": "Sergey Mitrofanov",
       "first_seen": "2026-12-17",
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1151194",
+      "signals": [],
+      "status": "watching",
+      "last_seen": "2026-12-18"
+    },
+    "njb:26-24093": {
+      "court": "njb",
+      "case_no": "26-24093",
+      "name": "Jerry A Nardella",
+      "first_seen": "2026-12-18",
+      "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1151214",
       "signals": [],
       "status": "watching",
       "last_seen": "2026-12-18"
