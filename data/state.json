@@ -92,7 +92,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-21"
     },
     "njb:26-21382": {
       "court": "njb",
@@ -238,7 +238,7 @@
         "first_day"
       ],
       "status": "queued",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     "njb:26-21577": {
       "court": "njb",
@@ -401,7 +401,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1148726",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-21"
     },
     "nysb:26-23046": {
       "court": "nysb",
@@ -423,7 +423,7 @@
         "dip"
       ],
       "status": "expired",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     "njb:26-21855": {
       "court": "njb",
@@ -562,7 +562,7 @@
         "joint_admin"
       ],
       "status": "queued",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-21"
     },
     "njb:26-21913": {
       "court": "njb",
@@ -592,7 +592,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1148840",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-21"
     },
     "nysb:26-36122": {
       "court": "nysb",
@@ -602,7 +602,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?337870",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-21"
     },
     "nysb:26-36123": {
       "court": "nysb",
@@ -624,7 +624,7 @@
         "first_day"
       ],
       "status": "expired",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     "txsb:26-37946": {
       "court": "txsb",
@@ -786,7 +786,7 @@
         "first_day"
       ],
       "status": "expired",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     "nysb:26-12527": {
       "court": "nysb",
@@ -986,7 +986,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     "txsb:26-37994": {
       "court": "txsb",
@@ -1008,7 +1008,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11686": {
       "court": "deb",
@@ -1020,7 +1020,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11685": {
       "court": "deb",
@@ -1032,7 +1032,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11684": {
       "court": "deb",
@@ -1044,7 +1044,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11683": {
       "court": "deb",
@@ -1056,7 +1056,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11682": {
       "court": "deb",
@@ -1068,7 +1068,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11681": {
       "court": "deb",
@@ -1083,7 +1083,7 @@
         "joint_admin"
       ],
       "status": "queued",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11700": {
       "court": "deb",
@@ -1095,7 +1095,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11699": {
       "court": "deb",
@@ -1107,7 +1107,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11698": {
       "court": "deb",
@@ -1119,7 +1119,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11697": {
       "court": "deb",
@@ -1131,7 +1131,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11696": {
       "court": "deb",
@@ -1143,7 +1143,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11695": {
       "court": "deb",
@@ -1155,7 +1155,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11694": {
       "court": "deb",
@@ -1167,7 +1167,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11693": {
       "court": "deb",
@@ -1179,7 +1179,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11692": {
       "court": "deb",
@@ -1191,7 +1191,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11691": {
       "court": "deb",
@@ -1203,7 +1203,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11690": {
       "court": "deb",
@@ -1215,7 +1215,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11689": {
       "court": "deb",
@@ -1227,7 +1227,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11688": {
       "court": "deb",
@@ -1239,7 +1239,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11704": {
       "court": "deb",
@@ -1251,7 +1251,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11703": {
       "court": "deb",
@@ -1263,7 +1263,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11702": {
       "court": "deb",
@@ -1275,7 +1275,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11701": {
       "court": "deb",
@@ -1287,7 +1287,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "njb:26-22136": {
       "court": "njb",
@@ -1351,7 +1351,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-12"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11714": {
       "court": "deb",
@@ -1363,7 +1363,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11713": {
       "court": "deb",
@@ -1375,7 +1375,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11712": {
       "court": "deb",
@@ -1387,7 +1387,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11711": {
       "court": "deb",
@@ -1399,7 +1399,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11710": {
       "court": "deb",
@@ -1411,7 +1411,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "nysb:26-12197": {
       "court": "nysb",
@@ -1467,7 +1467,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?337993",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     "njb:26-22270": {
       "court": "njb",
@@ -1501,7 +1501,7 @@
         "first_day"
       ],
       "status": "queued",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11749": {
       "court": "deb",
@@ -1516,7 +1516,7 @@
         "joint_admin"
       ],
       "status": "queued",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11753": {
       "court": "deb",
@@ -1601,7 +1601,7 @@
         "dip"
       ],
       "status": "expired",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-21"
     },
     "nysb:26-12602": {
       "court": "nysb",
@@ -1621,7 +1621,7 @@
       "link": "https://ecf.deb.uscourts.gov/cgi-bin/DktRpt.pl?203314",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-12-21"
     },
     "njb:26-22459": {
       "court": "njb",
@@ -1633,7 +1633,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-21"
     },
     "nysb:26-36166": {
       "court": "nysb",
@@ -1676,7 +1676,7 @@
         "first_day"
       ],
       "status": "queued",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-21"
     },
     "njb:26-22537": {
       "court": "njb",
@@ -1733,7 +1733,7 @@
         "joint_admin"
       ],
       "status": "queued",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11787": {
       "court": "deb",
@@ -2120,7 +2120,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338246",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-21"
     },
     "nysb:26-12690": {
       "court": "nysb",
@@ -2170,7 +2170,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338294",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-21"
     },
     "njb:26-22988": {
       "court": "njb",
@@ -2247,7 +2247,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338338",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-21"
     },
     "nysb:26-36238": {
       "court": "nysb",
@@ -2270,7 +2270,7 @@
         "first_day"
       ],
       "status": "queued",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     "nysb:26-23167": {
       "court": "nysb",
@@ -2290,7 +2290,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338340",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-21"
     },
     "njb:26-23095": {
       "court": "njb",
@@ -2330,7 +2330,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338370",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     "nysb:26-23173": {
       "court": "nysb",
@@ -2382,7 +2382,7 @@
         "first_day"
       ],
       "status": "expired",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     "nysb:26-12764": {
       "court": "nysb",
@@ -2392,7 +2392,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338424",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     "njb:26-23326": {
       "court": "njb",
@@ -2404,7 +2404,7 @@
         "first_day"
       ],
       "status": "expired",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11889": {
       "court": "deb",
@@ -2416,7 +2416,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     "nysb:26-23197": {
       "court": "nysb",
@@ -2442,7 +2442,7 @@
         "joint_admin"
       ],
       "status": "queued",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11906": {
       "court": "deb",
@@ -2454,7 +2454,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11919": {
       "court": "deb",
@@ -2492,7 +2492,7 @@
         "joint_admin"
       ],
       "status": "queued",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     "nysb:26-36277": {
       "court": "nysb",
@@ -2564,7 +2564,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1150673",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     "nysb:26-12840": {
       "court": "nysb",
@@ -2764,7 +2764,7 @@
         "joint_admin"
       ],
       "status": "watching",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-21"
     },
     "njb:26-23749": {
       "court": "njb",
@@ -2777,7 +2777,7 @@
         "joint_admin"
       ],
       "status": "watching",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-21"
     },
     "njb:26-23838": {
       "court": "njb",
@@ -2809,7 +2809,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338700",
       "signals": [],
       "status": "watching",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-21"
     },
     "nysb:26-12902": {
       "court": "nysb",
@@ -2819,7 +2819,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338693",
       "signals": [],
       "status": "watching",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     "nysb:26-12901": {
       "court": "nysb",
@@ -2876,7 +2876,7 @@
         "joint_admin"
       ],
       "status": "queued",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     "deb:26-11995": {
       "court": "deb",
@@ -2916,7 +2916,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1151134",
       "signals": [],
       "status": "watching",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     "njb:26-24010": {
       "court": "njb",
@@ -2996,7 +2996,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1151145",
       "signals": [],
       "status": "watching",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-21"
     },
     "njb:26-24073": {
       "court": "njb",
@@ -3016,7 +3016,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1151214",
       "signals": [],
       "status": "watching",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     "nysb:26-12969": {
       "court": "nysb",
@@ -3024,6 +3024,16 @@
       "name": "Qnary LLC",
       "first_seen": "2026-12-18",
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338817",
+      "signals": [],
+      "status": "watching",
+      "last_seen": "2026-12-21"
+    },
+    "njb:26-24174": {
+      "court": "njb",
+      "case_no": "26-24174",
+      "name": "Eduardo Genao",
+      "first_seen": "2026-12-21",
+      "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1151299",
       "signals": [],
       "status": "watching",
       "last_seen": "2026-12-21"
