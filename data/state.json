@@ -986,7 +986,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-24"
     },
     "txsb:26-37994": {
       "court": "txsb",
@@ -2729,7 +2729,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1150740",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-24"
     },
     "deb:26-11966": {
       "court": "deb",
@@ -2799,7 +2799,7 @@
         "first_day"
       ],
       "status": "watching",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     "nysb:26-36319": {
       "court": "nysb",
@@ -3026,7 +3026,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338817",
       "signals": [],
       "status": "watching",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     "njb:26-24174": {
       "court": "njb",
