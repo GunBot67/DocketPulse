@@ -2764,7 +2764,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-25"
     },
     "njb:26-23749": {
       "court": "njb",
@@ -2777,7 +2777,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-25"
     },
     "njb:26-23838": {
       "court": "njb",
@@ -2829,7 +2829,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338691",
       "signals": [],
       "status": "watching",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-25"
     },
     "deb:26-11060": {
       "court": "deb",
