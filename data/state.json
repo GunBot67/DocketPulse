@@ -102,7 +102,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1148245",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-12"
+      "last_seen": "2026-12-29"
     },
     "njb:26-21388": {
       "court": "njb",
@@ -183,7 +183,7 @@
         "first_day"
       ],
       "status": "queued",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-29"
     },
     "njb:26-21480": {
       "court": "njb",
@@ -602,7 +602,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?337870",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-29"
     },
     "nysb:26-36123": {
       "court": "nysb",
@@ -1696,7 +1696,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338097",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-29"
     },
     "nysb:26-23108": {
       "court": "nysb",
@@ -2140,7 +2140,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338276",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-29"
     },
     "nysb:26-23148": {
       "court": "nysb",
@@ -2200,7 +2200,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338321",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-29"
     },
     "njb:26-23058": {
       "court": "njb",
@@ -2225,7 +2225,7 @@
         "first_day"
       ],
       "status": "queued",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-29"
     },
     "deb:26-11845": {
       "court": "deb",
@@ -2280,7 +2280,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338350",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-29"
     },
     "nysb:26-23166": {
       "court": "nysb",
@@ -2310,7 +2310,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338358",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-29"
     },
     "njb:26-23142": {
       "court": "njb",
@@ -2392,7 +2392,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338424",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-29"
     },
     "njb:26-23326": {
       "court": "njb",
@@ -2564,7 +2564,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1150673",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-29"
     },
     "nysb:26-12840": {
       "court": "nysb",
@@ -2926,7 +2926,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1151131",
       "signals": [],
       "status": "watching",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-29"
     },
     "deb:26-12002": {
       "court": "deb",
@@ -3104,6 +3104,26 @@
       "name": "Sylvia Stanley-Dummett",
       "first_seen": "2026-12-28",
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338898",
+      "signals": [],
+      "status": "watching",
+      "last_seen": "2026-12-29"
+    },
+    "nysb:26-23285": {
+      "court": "nysb",
+      "case_no": "26-23285",
+      "name": "Terez Maytal Taibe",
+      "first_seen": "2026-12-29",
+      "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338916",
+      "signals": [],
+      "status": "watching",
+      "last_seen": "2026-12-29"
+    },
+    "njb:26-24380": {
+      "court": "njb",
+      "case_no": "26-24380",
+      "name": "Dwayne Smith",
+      "first_seen": "2026-12-29",
+      "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1151523",
       "signals": [],
       "status": "watching",
       "last_seen": "2026-12-29"
