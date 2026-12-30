@@ -592,7 +592,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1148840",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-30"
     },
     "nysb:26-36122": {
       "court": "nysb",
@@ -2512,7 +2512,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338563",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-28"
+      "last_seen": "2026-12-30"
     },
     "nysb:26-12831": {
       "court": "nysb",
@@ -3106,7 +3106,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338898",
       "signals": [],
       "status": "watching",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     "nysb:26-23285": {
       "court": "nysb",
@@ -3124,6 +3124,16 @@
       "name": "Dwayne Smith",
       "first_seen": "2026-12-29",
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1151523",
+      "signals": [],
+      "status": "watching",
+      "last_seen": "2026-12-30"
+    },
+    "nysb:26-13015": {
+      "court": "nysb",
+      "case_no": "26-13015",
+      "name": "Colima Taqueria LLC",
+      "first_seen": "2026-12-30",
+      "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338929",
       "signals": [],
       "status": "watching",
       "last_seen": "2026-12-30"
