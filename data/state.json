@@ -986,7 +986,7 @@
         "joint_admin"
       ],
       "status": "expired",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     "txsb:26-37994": {
       "court": "txsb",
@@ -1317,7 +1317,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1149071",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-31"
     },
     "txsb:26-38050": {
       "court": "txsb",
@@ -2442,7 +2442,7 @@
         "joint_admin"
       ],
       "status": "queued",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     "deb:26-11906": {
       "court": "deb",
@@ -2544,7 +2544,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338544",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-31"
     },
     "nysb:26-12857": {
       "court": "nysb",
@@ -3180,6 +3180,36 @@
       "name": "CMB Network, LLC",
       "first_seen": "2026-12-31",
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1151639",
+      "signals": [],
+      "status": "watching",
+      "last_seen": "2026-12-31"
+    },
+    "deb:26-12074": {
+      "court": "deb",
+      "case_no": "26-12074",
+      "name": "Presort Windup, Inc.",
+      "first_seen": "2026-12-31",
+      "link": "https://ecf.deb.uscourts.gov/cgi-bin/DktRpt.pl?203731",
+      "signals": [],
+      "status": "watching",
+      "last_seen": "2026-12-31"
+    },
+    "nysb:26-13033": {
+      "court": "nysb",
+      "case_no": "26-13033",
+      "name": "Premier Hotels 9 LLC",
+      "first_seen": "2026-12-31",
+      "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338969",
+      "signals": [],
+      "status": "watching",
+      "last_seen": "2026-12-31"
+    },
+    "njb:26-24520": {
+      "court": "njb",
+      "case_no": "26-24520",
+      "name": "Net Gain Marketing, Inc.",
+      "first_seen": "2026-12-31",
+      "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1151664",
       "signals": [],
       "status": "watching",
       "last_seen": "2026-12-31"
