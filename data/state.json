@@ -2090,7 +2090,7 @@
         "first_day"
       ],
       "status": "expired",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-31"
     },
     "nysb:26-36217": {
       "court": "nysb",
@@ -2670,7 +2670,7 @@
       "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1150690",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     "njb:26-23655": {
       "court": "njb",
@@ -2751,7 +2751,7 @@
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338642",
       "signals": [],
       "status": "expired",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-31"
     },
     "njb:26-23752": {
       "court": "njb",
@@ -3144,6 +3144,42 @@
       "name": "Super Dollar Discount LLC",
       "first_seen": "2026-12-31",
       "link": "https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338937",
+      "signals": [],
+      "status": "watching",
+      "last_seen": "2026-12-31"
+    },
+    "deb:26-12067": {
+      "court": "deb",
+      "case_no": "26-12067",
+      "name": "Tactics Distribution LLC",
+      "first_seen": "2026-12-31",
+      "link": "https://ecf.deb.uscourts.gov/cgi-bin/DktRpt.pl?203723",
+      "signals": [
+        "claims_agent",
+        "first_day",
+        "joint_admin"
+      ],
+      "status": "queued",
+      "last_seen": "2026-12-31"
+    },
+    "deb:26-12068": {
+      "court": "deb",
+      "case_no": "26-12068",
+      "name": "Efuego Corp.",
+      "first_seen": "2026-12-31",
+      "link": "https://ecf.deb.uscourts.gov/cgi-bin/DktRpt.pl?203724",
+      "signals": [
+        "joint_admin"
+      ],
+      "status": "watching",
+      "last_seen": "2026-12-31"
+    },
+    "njb:26-24495": {
+      "court": "njb",
+      "case_no": "26-24495",
+      "name": "CMB Network, LLC",
+      "first_seen": "2026-12-31",
+      "link": "https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1151639",
       "signals": [],
       "status": "watching",
       "last_seen": "2026-12-31"
